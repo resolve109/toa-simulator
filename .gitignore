@@ -416,3 +416,68 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# ai
+CLAUDE.md
+.claude/
+/claude/
+
+# Node modules
+node_modules/
+.nuxt/
+dist/
+build/
+.vite/
+.next/
+.out/
+.cache/
+
+# Log files
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+.pnp/
+.cache/
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Optional stylelint cache
+.stylelintcache
+
+# Microbundle cache
+.rpt2_cache/
+.snowpack/
+.esbuild/
+
+# SvelteKit build / output folder
+.build/
+.svelte-kit/
+
+# Tailwind CSS cache
+.tailwindcss/
+# Compiled output
+public/build/
+dist/
+# Storybook build outputs
+storybook-static/
+.out/
+# Vite cache
+.vite/
+# Astro build output
+.dist/
+# Remix build output
+build/
+# Expo
+.expo/
+.expo-shared/
